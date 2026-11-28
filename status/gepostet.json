@@ -87,7 +87,8 @@
     "reels/Ohne Lösung/Streichhölzer/9x_KLUG_BildReel_Streichhoelzer_B1107-1405_02_leicht_A.mp4",
     "reels/Logik/9x_KLUG_Logik_0002_Abziehen.mp4",
     "reels/Ohne Lösung/Symbolrätsel/9x_KLUG_BildReel_Symbolraetsel_B1107-1349_02_leicht_A.mp4",
-    "karussells/9x_KLUG_Minensuche_2026-10-17/Post_01_Minensuche"
+    "karussells/9x_KLUG_Minensuche_2026-10-17/Post_01_Minensuche",
+    "reels/Suchsel/9x_KLUG_Suchsel_Berufe_ANWALT_ARZT_IMKER.mp4"
   ],
   "termine_erledigt": [
     "2026-10-19_08:00_reel",
@@ -177,7 +178,8 @@
     "2026-11-26_21:00_raetsel",
     "2026-11-27_16:30_reel_extra_logik",
     "2026-11-27_21:00_raetsel",
-    "2026-11-28_16:30_karussell"
+    "2026-11-28_16:30_karussell",
+    "2026-11-28_16:30_reel_extra_suchsel"
   ],
   "letzter_reel_typ": "wahr oder falsch",
   "token_erneuert": "2026-11-23",
@@ -817,6 +819,13 @@
       "art": "Minensuche",
       "quelle": "karussells/9x_KLUG_Minensuche_2026-10-17/Post_01_Minensuche",
       "test": false
+    },
+    {
+      "zeit": "2026-11-28T17:00+01:00",
+      "typ": "reel",
+      "art": "Suchsel",
+      "quelle": "reels/Suchsel/9x_KLUG_Suchsel_Berufe_ANWALT_ARZT_IMKER.mp4",
+      "test": false
     }
   ],
   "fehlversuche": {
@@ -976,6 +985,9 @@
       "status": "aus"
     },
     "reels/Ohne Lösung/Symbolrätsel/9x_KLUG_BildReel_Symbolraetsel_B1107-1349_02_leicht_A.mp4": {
+      "status": "aus"
+    },
+    "reels/Suchsel/9x_KLUG_Suchsel_Berufe_ANWALT_ARZT_IMKER.mp4": {
       "status": "aus"
     }
   },
@@ -1238,6 +1250,12 @@
       "id": "1157153643446868",
       "link": "https://www.facebook.com/reel/1157153643446868/",
       "zeit": "2026-11-27T21:15+01:00"
+    },
+    "reels/Suchsel/9x_KLUG_Suchsel_Berufe_ANWALT_ARZT_IMKER.mp4": {
+      "status": "ok",
+      "id": "1177834774730012",
+      "link": "https://www.facebook.com/reel/1177834774730012/",
+      "zeit": "2026-11-28T17:01+01:00"
     }
   },
   "letzte_raetsel_art": "Symbolrätsel"
