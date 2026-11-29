@@ -209,9 +209,20 @@ def extra_termine(cfg):
     return cfg.get("extra_termine") or []
 
 
+DATUM_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
+
 def an_tag(extra, day):
-    tage = [norm(t)[:2] for t in (extra.get("tage") or WOCHENTAGE)]
-    return WOCHENTAGE[day.weekday()] in tage
+    """Läuft der Termin an diesem Tag?
+    tage: Wochentage (Mo, Di, ...) und/oder einzelne Daten (2026-12-06), gemischt erlaubt.
+    nicht_an (seit 29.11.2026, optional): einzelne Daten, an denen der Termin ausfällt
+    (bei der Reihe rückt dann einfach alles einen Termin weiter)."""
+    if day.isoformat() in {str(d).strip() for d in (extra.get("nicht_an") or [])}:
+        return False
+    tage = [str(t).strip() for t in (extra.get("tage") or WOCHENTAGE)]
+    if day.isoformat() in [t for t in tage if DATUM_RE.match(t)]:
+        return True
+    return WOCHENTAGE[day.weekday()] in [norm(t)[:2] for t in tage if not DATUM_RE.match(t)]
 
 
 # Plattformen pro Termin (seit 08.11.2026): Ein Termin (zeitplan oder extra_termine) kann mit

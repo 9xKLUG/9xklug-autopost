@@ -25,6 +25,9 @@ zeitplan:
   - zeit: "16:30"
     typ: reel
     tage: [Mo, Mi, Sa, So]
+    # Adventssonntage 2026: hier läuft stattdessen das Adventsrätsel (siehe extra_termine, Ordner Advent).
+    # Die Reihe rückt einfach einen Termin weiter. Nach dem 20.12. wirken die Daten nicht mehr.
+    nicht_an: [2026-11-29, 2026-12-06, 2026-12-13, 2026-12-20]
   - zeit: "21:00"
     typ: raetsel
 
@@ -180,6 +183,18 @@ reel_rhythmus:
     youtube_text: "Wetten, das weißt du nicht? Schreib deine Antwort in die Kommentare."
 
 extra_termine:
+  - typ: reel
+    ordner: Advent
+    # Adventsrätsel 2026 (seit 29.11.2026): je Adventssonntag eins, der Reihe nach (Adventsraetsel_1 ... _4).
+    # Pro Reel MP4 + _Caption.txt + _Loesung.txt in den Ordner reels/Advent/ legen (Namen nicht ändern).
+    # Nach dem 20.12. läuft der Termin nicht mehr, nichts ändern nötig.
+    tage: [2026-11-29, 2026-12-06, 2026-12-13, 2026-12-20]
+    zeit: "16:30"
+    caption_datei: true
+    hook: "Adventsrätsel"
+    titelbild_vor_ende: 3.5
+    titelbild_oben: 100
+    youtube_text: "Adventsrätsel von 9x KLUG: jeden Adventssonntag ein neues Rätsel. Schreib deine Antwort in die Kommentare."
   - typ: reel
     ordner: Fun Fact
     tage: [Nie]
