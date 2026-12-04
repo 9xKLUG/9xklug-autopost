@@ -99,7 +99,8 @@
     "reels/Entweder oder/9x_KLUG_EntwederOder_Alle_Ameisen_der_Welt_oder_Alle_Menschen_der_Welt.mp4",
     "reels/Ohne Lösung/Zahlenschloss/9x_KLUG_BildReel_Zahlenschloss_B1107-1424_02_sehr-leicht_A.mp4",
     "reels/Schuettelgeschichte/9x_KLUG_Schuettelgeschichte_Geduld_uebersprang_sofort_Kapitel.mp4",
-    "reels/Ohne Lösung/Zahnräder/9x_KLUG_BildReel_Zahnraeder_B1107-1404_02_mittel_A.mp4"
+    "reels/Ohne Lösung/Zahnräder/9x_KLUG_BildReel_Zahnraeder_B1107-1404_02_mittel_A.mp4",
+    "reels/Logik/9x_KLUG_Logik_0003_Ueberlagern.mp4"
   ],
   "termine_erledigt": [
     "2026-10-19_08:00_reel",
@@ -201,7 +202,8 @@
     "2026-12-02_16:30_reel",
     "2026-12-02_21:00_raetsel",
     "2026-12-03_16:30_reel_extra_schuettelgeschichte",
-    "2026-12-03_21:00_raetsel"
+    "2026-12-03_21:00_raetsel",
+    "2026-12-04_16:30_reel_extra_logik"
   ],
   "letzter_reel_typ": "Entweder oder",
   "token_erneuert": "2026-11-30",
@@ -931,6 +933,13 @@
       "quelle": "reels/Ohne Lösung/Zahnräder/9x_KLUG_BildReel_Zahnraeder_B1107-1404_02_mittel_A.mp4",
       "test": false,
       "raetsel": true
+    },
+    {
+      "zeit": "2026-12-04T16:46+01:00",
+      "typ": "reel",
+      "art": "Logik",
+      "quelle": "reels/Logik/9x_KLUG_Logik_0003_Ueberlagern.mp4",
+      "test": false
     }
   ],
   "fehlversuche": {
@@ -1126,6 +1135,9 @@
       "status": "aus"
     },
     "reels/Ohne Lösung/Zahnräder/9x_KLUG_BildReel_Zahnraeder_B1107-1404_02_mittel_A.mp4": {
+      "status": "aus"
+    },
+    "reels/Logik/9x_KLUG_Logik_0003_Ueberlagern.mp4": {
       "status": "aus"
     }
   },
@@ -1460,6 +1472,12 @@
       "id": "1181322584404090",
       "link": "https://www.facebook.com/reel/1181322584404090/",
       "zeit": "2026-12-03T21:16+01:00"
+    },
+    "reels/Logik/9x_KLUG_Logik_0003_Ueberlagern.mp4": {
+      "status": "ok",
+      "id": "2119921011989975",
+      "link": "https://www.facebook.com/reel/2119921011989975/",
+      "zeit": "2026-12-04T16:47+01:00"
     }
   },
   "letzte_raetsel_art": "Zahnräder"
