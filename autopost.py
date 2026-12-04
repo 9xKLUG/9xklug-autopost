@@ -522,7 +522,25 @@ def rr_loesung(video):
             m = RR_SCHLUESSEL.match(z[i_d].strip())
             if m and "_" + norm(m.group(1)) + "_" in name:
                 return z[i_a].strip() or "nicht gefunden"
+    # seit 04.12.2026: Reel-Studio-Formate mit eigener Lösungsdatei (z. B. Kippen): erste Zeile der <Video>_Loesung.txt
+    for p in video.parent.iterdir():
+        if p.suffix.lower() == ".txt" and norm(p.stem) == norm(video.stem + "_Loesung"):
+            try:
+                hole_dateien([p])
+                zeile = next((l.strip() for l in lies_text(p).splitlines() if l.strip()), "")
+                return zeile or "nicht gefunden"
+            except Exception as fehler:
+                print("Lösungsdatei nicht lesbar:", p.name, fehler)
     return "nicht gefunden"
+
+
+def rr_titelbild_sekunde(cfg, art):
+    """Titelbild-Zeitpunkt: eigener Wert je Art (raetsel_reels -> titelbild_je_art), sonst titelbild_sekunde."""
+    rc = rr_cfg(cfg)
+    for a, sek in (rc.get("titelbild_je_art") or {}).items():
+        if norm(a) == norm(art or ""):
+            return sek
+    return rc.get("titelbild_sekunde", 1)
 
 
 def pick_raetsel(cfg, last_art, pool):
@@ -779,7 +797,7 @@ def build(item_type, cfg, st, day, test=False, extra=None):
         shutil.copy(video, SITE / vname)
         rc = rr_cfg(cfg)
         cname = f"{stamp}_cover.jpg"
-        grund = titelbild_aus_video(SITE / vname, rc.get("titelbild_sekunde", 1), SITE / cname,
+        grund = titelbild_aus_video(SITE / vname, rr_titelbild_sekunde(cfg, art), SITE / cname,
                                     oben=rc.get("titelbild_oben", 0))
         if grund:
             cname = None

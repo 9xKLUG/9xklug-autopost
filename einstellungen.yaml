@@ -293,13 +293,19 @@ raetsel_reels:
   # (titelbild_oben 65 = Rätselbild aus dem Reel-Studio mittig im 3:4-Raster)
   titelbild_sekunde: 1
   titelbild_oben: 65
+  # Eigener Titelbild-Zeitpunkt je Art (seit 04.12.2026). Kippen: Frage, Feld und A–D sichtbar, Intro vorbei.
+  titelbild_je_art:
+    Kippen: 9.8
   # Reihenfolge der Arten (der Reihe nach, dann wieder von vorn).
   # Zum Umsortieren einfach die Zeilen verschieben. Name = Ordnername.
+  # Seit 04.12.2026: 14 Arten = genau 2 Wochen, jede Art läuft immer am selben Wochentag
+  # (Start Fr 04.12. mit Kippen). Papierfalten und Gedrehte Figur nie am Wochenende und nicht hintereinander.
+  # Kommt eine Art dazu oder ist eine leer, verschiebt sich das Raster: dann neu ausrichten.
   rhythmus:
+    - Kippen
     - Buchstabenreihe
-    - Gedrehte Figur
     - Minensuche
-    - Papierfalten
+    - Gedrehte Figur
     - Quadrate zählen
     - Streichhölzer
     - Symbolrätsel
@@ -308,6 +314,7 @@ raetsel_reels:
     - Zahlenmauer
     - Zahlenreihe
     - Zahlenschloss
+    - Papierfalten
     - Zahnräder
 
 # Bausteine für die Reel-Captions (siehe Erklärung oben bei REELS).

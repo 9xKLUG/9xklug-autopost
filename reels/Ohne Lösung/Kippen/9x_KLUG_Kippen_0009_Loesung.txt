@@ -1,0 +1,8 @@
+KIPPEN #9: Antwort A
+
+Zweimal nach rechts drehen, nach jeder Drehung fällt jeder Block einzeln nach unten.
+
+A: richtig
+B: nur einmal gedreht
+C: auf den Kopf gestellt (halbe Drehung, nur einmal fallen)
+D: um eine Stelle verrutscht
