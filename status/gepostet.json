@@ -109,7 +109,8 @@
     "reels/optische täuschung/9x_KLUG_Reel_Vergleiche_die_beiden_orangen_Balken.mp4",
     "reels/Ohne Lösung/Gedrehte Figur/9x_KLUG_BildReel_Gedrehte_Figur_B1107-1425_03_extrem-schwer_A.mp4",
     "reels/Waage/9x_KLUG_Waage_0004.mp4",
-    "reels/Ohne Lösung/Quadrate zählen/9x_KLUG_BildReel_Quadrate_zaehlen_B1107-1401_03_leicht_A.mp4"
+    "reels/Ohne Lösung/Quadrate zählen/9x_KLUG_BildReel_Quadrate_zaehlen_B1107-1401_03_leicht_A.mp4",
+    "reels/wahr oder falsch/9x_KLUG_Reel_WAHR_ODER_FALSCH_wasserfall.mp4"
   ],
   "termine_erledigt": [
     "2026-10-19_08:00_reel",
@@ -221,9 +222,10 @@
     "2026-12-07_16:30_reel",
     "2026-12-07_21:00_raetsel",
     "2026-12-08_16:30_reel_extra_waage",
-    "2026-12-08_21:00_raetsel"
+    "2026-12-08_21:00_raetsel",
+    "2026-12-09_16:30_reel"
   ],
-  "letzter_reel_typ": "optische täuschung",
+  "letzter_reel_typ": "wahr oder falsch",
   "token_erneuert": "2026-12-07",
   "verlauf": [
     {
@@ -1026,6 +1028,13 @@
       "quelle": "reels/Ohne Lösung/Quadrate zählen/9x_KLUG_BildReel_Quadrate_zaehlen_B1107-1401_03_leicht_A.mp4",
       "test": false,
       "raetsel": true
+    },
+    {
+      "zeit": "2026-12-09T16:46+01:00",
+      "typ": "reel",
+      "art": "wahr oder falsch",
+      "quelle": "reels/wahr oder falsch/9x_KLUG_Reel_WAHR_ODER_FALSCH_wasserfall.mp4",
+      "test": false
     }
   ],
   "fehlversuche": {
@@ -1251,6 +1260,9 @@
       "status": "aus"
     },
     "reels/Ohne Lösung/Quadrate zählen/9x_KLUG_BildReel_Quadrate_zaehlen_B1107-1401_03_leicht_A.mp4": {
+      "status": "aus"
+    },
+    "reels/wahr oder falsch/9x_KLUG_Reel_WAHR_ODER_FALSCH_wasserfall.mp4": {
       "status": "aus"
     }
   },
@@ -1645,6 +1657,12 @@
       "id": "3277165625813290",
       "link": "https://www.facebook.com/reel/3277165625813290/",
       "zeit": "2026-12-08T21:16+01:00"
+    },
+    "reels/wahr oder falsch/9x_KLUG_Reel_WAHR_ODER_FALSCH_wasserfall.mp4": {
+      "status": "ok",
+      "id": "1862012604951987",
+      "link": "https://www.facebook.com/reel/1862012604951987/",
+      "zeit": "2026-12-09T16:46+01:00"
     }
   },
   "letzte_raetsel_art": "Quadrate zählen"
