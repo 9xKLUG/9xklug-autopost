@@ -112,7 +112,8 @@
     "reels/Ohne Lösung/Quadrate zählen/9x_KLUG_BildReel_Quadrate_zaehlen_B1107-1401_03_leicht_A.mp4",
     "reels/wahr oder falsch/9x_KLUG_Reel_WAHR_ODER_FALSCH_wasserfall.mp4",
     "reels/Ohne Lösung/Streichhölzer/9x_KLUG_BildReel_Streichhoelzer_B1107-1405_03_leicht_A.mp4",
-    "reels/Schuettelgeschichte/9x_KLUG_Schuettelgeschichte_Hellseher_verpasste_gerechnet.mp4"
+    "reels/Schuettelgeschichte/9x_KLUG_Schuettelgeschichte_Hellseher_verpasste_gerechnet.mp4",
+    "reels/Ohne Lösung/Symbolrätsel/9x_KLUG_BildReel_Symbolraetsel_B1107-1349_03_leicht_A.mp4"
   ],
   "termine_erledigt": [
     "2026-10-19_08:00_reel",
@@ -227,7 +228,8 @@
     "2026-12-08_21:00_raetsel",
     "2026-12-09_16:30_reel",
     "2026-12-09_21:00_raetsel",
-    "2026-12-10_16:30_reel_extra_schuettelgeschichte"
+    "2026-12-10_16:30_reel_extra_schuettelgeschichte",
+    "2026-12-10_21:00_raetsel"
   ],
   "letzter_reel_typ": "wahr oder falsch",
   "token_erneuert": "2026-12-07",
@@ -1054,6 +1056,14 @@
       "art": "Schuettelgeschichte",
       "quelle": "reels/Schuettelgeschichte/9x_KLUG_Schuettelgeschichte_Hellseher_verpasste_gerechnet.mp4",
       "test": false
+    },
+    {
+      "zeit": "2026-12-10T21:16+01:00",
+      "typ": "reel",
+      "art": "Symbolrätsel",
+      "quelle": "reels/Ohne Lösung/Symbolrätsel/9x_KLUG_BildReel_Symbolraetsel_B1107-1349_03_leicht_A.mp4",
+      "test": false,
+      "raetsel": true
     }
   ],
   "fehlversuche": {
@@ -1288,6 +1298,9 @@
       "status": "aus"
     },
     "reels/Schuettelgeschichte/9x_KLUG_Schuettelgeschichte_Hellseher_verpasste_gerechnet.mp4": {
+      "status": "aus"
+    },
+    "reels/Ohne Lösung/Symbolrätsel/9x_KLUG_BildReel_Symbolraetsel_B1107-1349_03_leicht_A.mp4": {
       "status": "aus"
     }
   },
@@ -1700,7 +1713,13 @@
       "id": "1734585524674106",
       "link": "https://www.facebook.com/reel/1734585524674106/",
       "zeit": "2026-12-10T16:46+01:00"
+    },
+    "reels/Ohne Lösung/Symbolrätsel/9x_KLUG_BildReel_Symbolraetsel_B1107-1349_03_leicht_A.mp4": {
+      "status": "ok",
+      "id": "2346626479404039",
+      "link": "https://www.facebook.com/reel/2346626479404039/",
+      "zeit": "2026-12-10T21:16+01:00"
     }
   },
-  "letzte_raetsel_art": "Streichhölzer"
+  "letzte_raetsel_art": "Symbolrätsel"
 }
