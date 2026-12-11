@@ -114,7 +114,8 @@
     "reels/Ohne Lösung/Streichhölzer/9x_KLUG_BildReel_Streichhoelzer_B1107-1405_03_leicht_A.mp4",
     "reels/Schuettelgeschichte/9x_KLUG_Schuettelgeschichte_Hellseher_verpasste_gerechnet.mp4",
     "reels/Ohne Lösung/Symbolrätsel/9x_KLUG_BildReel_Symbolraetsel_B1107-1349_03_leicht_A.mp4",
-    "reels/Logik/9x_KLUG_Logik_0004_Gemeinsam.mp4"
+    "reels/Logik/9x_KLUG_Logik_0004_Gemeinsam.mp4",
+    "reels/Ohne Lösung/Würfelnetz/9x_KLUG_BildReel_Wuerfelnetz_B1107-1403_03_leicht_A.mp4"
   ],
   "termine_erledigt": [
     "2026-10-19_08:00_reel",
@@ -231,7 +232,8 @@
     "2026-12-09_21:00_raetsel",
     "2026-12-10_16:30_reel_extra_schuettelgeschichte",
     "2026-12-10_21:00_raetsel",
-    "2026-12-11_16:30_reel_extra_logik"
+    "2026-12-11_16:30_reel_extra_logik",
+    "2026-12-11_21:00_raetsel"
   ],
   "letzter_reel_typ": "wahr oder falsch",
   "token_erneuert": "2026-12-07",
@@ -1073,6 +1075,14 @@
       "art": "Logik",
       "quelle": "reels/Logik/9x_KLUG_Logik_0004_Gemeinsam.mp4",
       "test": false
+    },
+    {
+      "zeit": "2026-12-11T21:15+01:00",
+      "typ": "reel",
+      "art": "Würfelnetz",
+      "quelle": "reels/Ohne Lösung/Würfelnetz/9x_KLUG_BildReel_Wuerfelnetz_B1107-1403_03_leicht_A.mp4",
+      "test": false,
+      "raetsel": true
     }
   ],
   "fehlversuche": {
@@ -1313,6 +1323,9 @@
       "status": "aus"
     },
     "reels/Logik/9x_KLUG_Logik_0004_Gemeinsam.mp4": {
+      "status": "aus"
+    },
+    "reels/Ohne Lösung/Würfelnetz/9x_KLUG_BildReel_Wuerfelnetz_B1107-1403_03_leicht_A.mp4": {
       "status": "aus"
     }
   },
@@ -1737,7 +1750,13 @@
       "id": "1495491255881590",
       "link": "https://www.facebook.com/reel/1495491255881590/",
       "zeit": "2026-12-11T16:46+01:00"
+    },
+    "reels/Ohne Lösung/Würfelnetz/9x_KLUG_BildReel_Wuerfelnetz_B1107-1403_03_leicht_A.mp4": {
+      "status": "ok",
+      "id": "1726359385498036",
+      "link": "https://www.facebook.com/reel/1726359385498036/",
+      "zeit": "2026-12-11T21:16+01:00"
     }
   },
-  "letzte_raetsel_art": "Symbolrätsel"
+  "letzte_raetsel_art": "Würfelnetz"
 }
