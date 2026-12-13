@@ -414,20 +414,44 @@ def ist_raetsel_quelle(cfg, quelle):
 
 
 def raetsel_files(cfg, st):
-    """dict Art-key -> noch nicht gepostete Videos (sortiert)."""
+    """dict Art-key -> noch nicht gepostete Videos (sortiert).
+    Seit 13.12.2026: Gibt es eine Art nicht unter reels/Ohne Lösung/, wird direkt unter reels/<Art>/ gesucht
+    (Logik und Waage laufen so im 21-Uhr-Wechsel, ohne dass ihre Ordner verschoben werden müssen)."""
     done = set(st["gepostet"])
     pool = {norm(a): [] for a in rr_arten(cfg)}
     if not REEL_DIR.exists():
         return pool
+    gefunden = set()
     basis = [d for d in REEL_DIR.iterdir() if d.is_dir() and norm(d.name) == norm(rr_ordnername(cfg))]
-    if not basis:
-        return pool
-    for d in basis[0].iterdir():
-        if d.is_dir() and norm(d.name) in pool:
+    ordner = list(basis[0].iterdir()) if basis else []
+    ordner += [d for d in REEL_DIR.iterdir() if not basis or d != basis[0]]
+    for d in ordner:
+        k = norm(d.name)
+        if d.is_dir() and k in pool and k not in gefunden:
+            gefunden.add(k)
             vids = sorted([f for f in d.iterdir() if f.suffix.lower() in {".mp4", ".mov"}],
                           key=lambda p: natkey(p.name))
-            pool[norm(d.name)] = [v for v in vids if rel(v) not in done]
+            pool[k] = [v for v in vids if rel(v) not in done]
     return pool
+
+
+def rr_eintrag(cfg, video):
+    """Für Arten außerhalb von reels/Ohne Lösung/ (Logik, Waage): ihr Reel-Eintrag aus einstellungen.yaml
+    (Titelbild, Facebook-/YouTube-Texte). Für die normalen Rätsel-Reels ohne Lösung: None."""
+    if ist_raetsel_quelle(cfg, rel(video)):
+        return None
+    return yt_eintrag(cfg, video.parent.name)
+
+
+def rr_titelbild(cfg, art, video):
+    """Titelbild-Einstellungen für ein Reel der Rätsel-Reihe (Eintrag mit titelbild_sekunde/_vor_ende/_oben)."""
+    e = rr_eintrag(cfg, video)
+    if e and (e.get("titelbild_sekunde") is not None or e.get("titelbild_vor_ende") is not None):
+        return {"ordner": art, "titelbild_sekunde": e.get("titelbild_sekunde"),
+                "titelbild_vor_ende": e.get("titelbild_vor_ende"), "titelbild_oben": e.get("titelbild_oben", 0)}
+    rc = rr_cfg(cfg)
+    return {"ordner": art, "titelbild_sekunde": rr_titelbild_sekunde(cfg, art),
+            "titelbild_oben": rc.get("titelbild_oben", 0)}
 
 
 def _aufraeumen(text):
@@ -795,16 +819,17 @@ def build(item_type, cfg, st, day, test=False, extra=None):
         vname = f"{stamp}_reel{video.suffix.lower()}"
         hole_dateien([video])
         shutil.copy(video, SITE / vname)
-        rc = rr_cfg(cfg)
+        tb = rr_titelbild(cfg, art, video)
         cname = f"{stamp}_cover.jpg"
-        grund = titelbild_aus_video(SITE / vname, rr_titelbild_sekunde(cfg, art), SITE / cname,
-                                    oben=rc.get("titelbild_oben", 0))
+        grund = titelbild_aus_video(SITE / vname, tb.get("titelbild_sekunde"), SITE / cname,
+                                    oben=tb.get("titelbild_oben", 0), vor_ende=tb.get("titelbild_vor_ende"))
         if grund:
             cname = None
             hinweis = " ".join(h for h in (hinweis, f"Titelbild für {rel(video)} nicht möglich ({grund}). "
                                                     "Instagram nimmt sein Standardbild.") if h)
         plan = {"typ": "reel", "raetsel": True, "art": art, "quelle": rel(video), "video": vname,
-                "cover": cname, "caption": caption, "loesung": rr_loesung(video)}
+                "cover": cname, "caption": caption,
+                "loesung": reihe_loesung(video) if rr_eintrag(cfg, video) else rr_loesung(video)}
     else:
         if extra:
             items = reel_files(cfg, st, [extra])[norm(extra["ordner"])]
@@ -1964,14 +1989,14 @@ def cmd_vorschau(days=14, ausgabe=True):
                     last_k = e["name"]
             elif slot["typ"] == "raetsel":
                 a, item, rcap, _ = pick_raetsel(cfg, last_r, rrpool)
-                art = (f"{rr_ordnername(cfg)}: {a}" if a else "-") + (f" ({nur})" if nur else "")
+                art = ((f"{rr_ordnername(cfg)}: {a}" if ist_raetsel_quelle(cfg, rel(item)) else a) if item else "-") \
+                    + (f" ({nur})" if nur else "")
                 datei = kurzname(rel(item)) if item else "KEIN VORRAT"
                 if item:
                     rrpool[norm(a)].remove(item)
                     last_r = a
                     titel.append((f"{wd[day.weekday()]} {day:%d.%m.} {slot['zeit']}",
-                                  {"ordner": a, "titelbild_sekunde": rc.get("titelbild_sekunde", 1),
-                                   "titelbild_oben": rc.get("titelbild_oben", 0)}, item))
+                                  rr_titelbild(cfg, a, item), item))
                 rcap = rcap or ""
                 lines.append(f"| {wd[day.weekday()]} {day:%d.%m.} | {slot['zeit']} | Rätsel-Reel | {art} | {datei} | "
                              f"{' / '.join(l for l in rcap.splitlines() if l.strip())} |")
@@ -2114,6 +2139,8 @@ def caption_liste(cfg, st):
     # Rätsel-Reels ohne Lösung: komplette Caption aus der Caption-Datei, Lösung aus der Übersicht
     for a, vids in raetsel_files(cfg, st).items():
         for v in vids:
+            if rr_eintrag(cfg, v) is not None or not ist_raetsel_quelle(cfg, rel(v)):
+                continue  # Logik/Waage: stehen oben schon mit ihrem eigenen Eintrag
             try:
                 cap, grund = rr_caption(cfg, v)
                 fb, fb_grund = rr_fb_text(cfg, v)

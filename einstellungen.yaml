@@ -18,16 +18,13 @@ aktiv_ab: 2026-10-19
 #   Erlaubt: instagram, facebook, youtube. Ohne plattformen = wie bisher überall
 #   (Instagram, danach Facebook und YouTube, soweit dort aktiv: true).
 #   Gilt auch für die Termine unter extra_termine. Tippfehler = Termin fällt aus + Mail.
-# Zeitplan seit 08.11.2026: zwei Posts pro Tag (16:30 und 21:00), nichts vor 16:30.
-#   16:30: Mo Fun Fact, Di Waage (seit 17.11., vorher Welches Jahr), Mi Reihe, Do Schüttelgeschichte (seit 10.11., vorher Was verbindet sie), Fr Logik (seit 14.11., vorher Wer bin ich),
-#          Sa Karussell (Instagram) + Suchsel (nur Facebook), So Reihe.
+# Zeitplan seit 13.12.2026: täglich 21:00 Rätsel (Wechsel über alle Arten, inkl. Logik und Waage),
+#   zusätzlich nur Di und Fr 16:30 die Reihe (Entweder oder, optische Täuschung, Wissensfragen).
+#   Adventssonntage (bis 20.12.) zusätzlich 16:30 Adventsrätsel (siehe extra_termine).
 zeitplan:
   - zeit: "16:30"
     typ: reel
-    tage: [Mo, Mi, Sa, So]
-    # Adventssonntage 2026: hier läuft stattdessen das Adventsrätsel (siehe extra_termine, Ordner Advent).
-    # Die Reihe rückt einfach einen Termin weiter. Nach dem 20.12. wirken die Daten nicht mehr.
-    nicht_an: [2026-11-29, 2026-12-06, 2026-12-13, 2026-12-20]
+    tage: [Di, Fr]
   - zeit: "21:00"
     typ: raetsel
 
@@ -123,6 +120,8 @@ karussell_rhythmus:
 #  titelbild_vor_ende = Titelbild so viele Sekunden vor Videoende (statt titelbild_sekunde),
 #  titelbild_oben = Pixelzeile, ab der der 3:4-Ausschnitt fürs Profil-Raster beginnt (Standard 0).
 # ------------------------------------------------------------
+#  Seit 13.12.2026 in der Reihe (Di/Fr 16:30): Entweder oder, optische täuschung, Wissensfragen.
+#  Ausreißer und wahr oder falsch sind raus (stehen unten bei extra_termine mit tage: [Nie]).
 #  Fun Fact läuft seit 31.10.2026 nicht mehr in der Reihe, sondern als fester Termin (seit 08.11.2026 Mo 16:30, siehe extra_termine).
 reel_rhythmus:
   - ordner: Entweder oder
@@ -132,20 +131,6 @@ reel_rhythmus:
     titelbild_vor_ende: 0.3
     titelbild_oben: 0
     youtube_text: "Zwei Antworten, eine stimmt. Welche ist es? Schreib deine Antwort in die Kommentare."
-  - ordner: Ausreißer
-    hashtags: "#rätsel #Denksport #knobeln #gehirnjogging #rätselspaß"
-    hook: "Eins passt nicht. Findest du es?"
-    aufforderung: suchen
-    titelbild_sekunde: 3
-    youtube_text: "Eins passt nicht. Hast du es vor der Auflösung gefunden?"
-    facebook_text: |
-      Einer passt nicht dazu. Finde ihn. 🔍
-
-      Alle sehen gleich aus. Fast alle. Einer tanzt aus der Reihe und hofft, dass du ihn übersiehst.
-
-      Beim „Ausreißer“ zählt nur eins: wie schnell deine Augen sind.
-
-      Na, sofort entdeckt oder bis zum Schluss gesucht? 👇
   - ordner: optische täuschung
     hashtags: "#rätsel #Denksport #knobeln #gehirnjogging #rätselspaß"
     hook: "Trau deinen Augen nicht."
@@ -160,20 +145,6 @@ reel_rhythmus:
       Bei den optischen Täuschungen merkst du, wie leicht sich selbst ein kluger Kopf reinlegen lässt.
 
       Na, durchschaut oder reingefallen? 👇
-  - ordner: wahr oder falsch
-    hashtags: "#rätsel #Denksport #knobeln #gehirnjogging #unnützeswissen"
-    hook: "Wahr oder falsch? Entscheide dich, bevor die Auflösung kommt."
-    aufforderung: wissen
-    titelbild_sekunde: 3
-    youtube_text: "Wahr oder falsch? Die meisten liegen daneben. Wie hast du getippt?"
-    facebook_text: |
-      Klingt logisch. Muss es aber nicht sein. 🤔
-
-      Eine Aussage. Wahr oder falsch. Wie schwer kann das schon sein?
-
-      Bei „Wahr oder falsch“ zeigt sich, wie viel von deinem Wissen wirklich Wissen ist und wie viel nur gut klingt.
-
-      Na, richtig erkannt oder auf den Leim gegangen? 👇
   - ordner: Wissensfragen
     # seit 09.11.2026: nur noch Reels ohne Auflösung (Reel-Studio), Texte aus der Caption-Datei
     caption_datei: true
@@ -196,6 +167,42 @@ extra_termine:
     titelbild_oben: 100
     youtube_text: "Adventsrätsel von 9x KLUG: jeden Adventssonntag ein neues Rätsel. Schreib deine Antwort in die Kommentare."
   - typ: reel
+    ordner: Ausreißer
+    # seit 13.12.2026 raus aus dem Autopost (Texte bleiben für facebook-nachholen)
+    tage: [Nie]
+    zeit: "16:30"
+    hashtags: "#rätsel #Denksport #knobeln #gehirnjogging #rätselspaß"
+    hook: "Eins passt nicht. Findest du es?"
+    aufforderung: suchen
+    titelbild_sekunde: 3
+    youtube_text: "Eins passt nicht. Hast du es vor der Auflösung gefunden?"
+    facebook_text: |
+      Einer passt nicht dazu. Finde ihn. 🔍
+
+      Alle sehen gleich aus. Fast alle. Einer tanzt aus der Reihe und hofft, dass du ihn übersiehst.
+
+      Beim „Ausreißer“ zählt nur eins: wie schnell deine Augen sind.
+
+      Na, sofort entdeckt oder bis zum Schluss gesucht? 👇
+  - typ: reel
+    ordner: wahr oder falsch
+    # seit 13.12.2026 raus aus dem Autopost (Texte bleiben für facebook-nachholen)
+    tage: [Nie]
+    zeit: "16:30"
+    hashtags: "#rätsel #Denksport #knobeln #gehirnjogging #unnützeswissen"
+    hook: "Wahr oder falsch? Entscheide dich, bevor die Auflösung kommt."
+    aufforderung: wissen
+    titelbild_sekunde: 3
+    youtube_text: "Wahr oder falsch? Die meisten liegen daneben. Wie hast du getippt?"
+    facebook_text: |
+      Klingt logisch. Muss es aber nicht sein. 🤔
+
+      Eine Aussage. Wahr oder falsch. Wie schwer kann das schon sein?
+
+      Bei „Wahr oder falsch“ zeigt sich, wie viel von deinem Wissen wirklich Wissen ist und wie viel nur gut klingt.
+
+      Na, richtig erkannt oder auf den Leim gegangen? 👇
+  - typ: reel
     ordner: Fun Fact
     tage: [Nie]
     zeit: "16:30"
@@ -217,7 +224,9 @@ extra_termine:
     # seit 17.11.2026 statt "Welches Jahr": Waagen-Rätsel aus dem Reel-Studio, ohne Auflösung.
     # Pro Reel MP4 + _Caption.txt + _Loesung.txt + _Titel.txt in den Ordner reels/Waage/ legen (Namen nicht ändern).
     # YouTube-Titel kommt aus der _Titel.txt (fehlt sie: erste Zeile der Caption).
-    tage: [Di]
+    # Seit 13.12.2026 kein eigener Termin mehr: Waage läuft im 21-Uhr-Wechsel (raetsel_reels -> rhythmus),
+    # Ordner bleibt reels/Waage/. Titelbild, Lösung und Texte kommen weiter von hier.
+    tage: [Nie]
     zeit: "16:30"
     caption_datei: true
     hook: "Wie viele gleichen die letzte Waage aus?"
@@ -246,7 +255,8 @@ extra_termine:
     ordner: Schuettelgeschichte
     # seit 10.11.2026 statt "Was verbindet sie": Schüttelgeschichte aus dem Reel-Studio, ohne Auflösung.
     # Pro Reel MP4 + _Caption.txt + _Loesung.txt in den Ordner reels/Schuettelgeschichte/ legen.
-    tage: [Do]
+    # Seit 13.12.2026 raus aus dem Autopost.
+    tage: [Nie]
     zeit: "16:30"
     caption_datei: true
     hook: "Entwirr die Geschichte. Schaffst du es?"
@@ -257,7 +267,9 @@ extra_termine:
     ordner: Logik
     # seit 14.11.2026 statt "Wer bin ich": Logik-Rätsel aus dem Reel-Studio, ohne Auflösung.
     # Pro Reel MP4 + _Caption.txt + _Loesung.txt in den Ordner reels/Logik/ legen (Namen nicht ändern).
-    tage: [Fr]
+    # Seit 13.12.2026 kein eigener Termin mehr: Logik läuft im 21-Uhr-Wechsel (raetsel_reels -> rhythmus),
+    # Ordner bleibt reels/Logik/. Titelbild, Lösung und Texte kommen weiter von hier.
+    tage: [Nie]
     zeit: "16:30"
     caption_datei: true
     hook: "Nur wenige lösen das. Findest du die Regel?"
@@ -298,13 +310,14 @@ raetsel_reels:
     Kippen: 9.8
   # Reihenfolge der Arten (der Reihe nach, dann wieder von vorn).
   # Zum Umsortieren einfach die Zeilen verschieben. Name = Ordnername.
-  # Seit 04.12.2026: 14 Arten = genau 2 Wochen, jede Art läuft immer am selben Wochentag
-  # (Start Fr 04.12. mit Kippen). Papierfalten und Gedrehte Figur nie am Wochenende und nicht hintereinander.
-  # Kommt eine Art dazu oder ist eine leer, verschiebt sich das Raster: dann neu ausrichten.
+  # Seit 13.12.2026: einfacher Wechsel über 16 Arten, keine festen Wochentage mehr.
+  # Logik und Waage liegen nicht unter "Ohne Lösung", sondern in reels/Logik/ und reels/Waage/
+  # (wird automatisch dort gesucht; Titelbild und Texte aus ihrem Eintrag bei extra_termine).
   rhythmus:
     - Kippen
     - Buchstabenreihe
     - Minensuche
+    - Logik
     - Gedrehte Figur
     - Quadrate zählen
     - Streichhölzer
@@ -312,6 +325,7 @@ raetsel_reels:
     - Würfelnetz
     - Würfeltürme
     - Zahlenmauer
+    - Waage
     - Zahlenreihe
     - Zahlenschloss
     - Papierfalten
