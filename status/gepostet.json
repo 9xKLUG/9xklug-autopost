@@ -99,7 +99,25 @@
     "reels/Entweder oder/9x_KLUG_EntwederOder_Alle_Ameisen_der_Welt_oder_Alle_Menschen_der_Welt.mp4",
     "reels/Ohne Lösung/Zahlenschloss/9x_KLUG_BildReel_Zahlenschloss_B1107-1424_02_sehr-leicht_A.mp4",
     "reels/Schuettelgeschichte/9x_KLUG_Schuettelgeschichte_Geduld_uebersprang_sofort_Kapitel.mp4",
-    "reels/Ohne Lösung/Zahnräder/9x_KLUG_BildReel_Zahnraeder_B1107-1404_02_mittel_A.mp4"
+    "reels/Ohne Lösung/Zahnräder/9x_KLUG_BildReel_Zahnraeder_B1107-1404_02_mittel_A.mp4",
+    "reels/Logik/9x_KLUG_Logik_0003_Ueberlagern.mp4",
+    "reels/Ohne Lösung/Kippen/9x_KLUG_Kippen_0001.mp4",
+    "reels/Ausreißer/9x_KLUG_Reel_Ausreisser_GEHIRN_GEHRIN_char.mp4",
+    "reels/Ohne Lösung/Buchstabenreihe/9x_KLUG_BildReel_Buchstabenreihe_B1107-1423_03_sehr-leicht_A.mp4",
+    "reels/Advent/Adventsraetsel_2.mp4",
+    "reels/Ohne Lösung/Minensuche/9x_KLUG_BildReel_Minensuche_B1107-1427_04_sehr-leicht_A.mp4",
+    "reels/optische täuschung/9x_KLUG_Reel_Vergleiche_die_beiden_orangen_Balken.mp4",
+    "reels/Ohne Lösung/Gedrehte Figur/9x_KLUG_BildReel_Gedrehte_Figur_B1107-1425_03_extrem-schwer_A.mp4",
+    "reels/Waage/9x_KLUG_Waage_0004.mp4",
+    "reels/Ohne Lösung/Quadrate zählen/9x_KLUG_BildReel_Quadrate_zaehlen_B1107-1401_03_leicht_A.mp4",
+    "reels/wahr oder falsch/9x_KLUG_Reel_WAHR_ODER_FALSCH_wasserfall.mp4",
+    "reels/Ohne Lösung/Streichhölzer/9x_KLUG_BildReel_Streichhoelzer_B1107-1405_03_leicht_A.mp4",
+    "reels/Schuettelgeschichte/9x_KLUG_Schuettelgeschichte_Hellseher_verpasste_gerechnet.mp4",
+    "reels/Ohne Lösung/Symbolrätsel/9x_KLUG_BildReel_Symbolraetsel_B1107-1349_03_leicht_A.mp4",
+    "reels/Logik/9x_KLUG_Logik_0004_Gemeinsam.mp4",
+    "reels/Ohne Lösung/Würfelnetz/9x_KLUG_BildReel_Wuerfelnetz_B1107-1403_03_leicht_A.mp4",
+    "reels/Wissensfragen/9x_KLUG_Wissensfrage_Was_wurde_mit_der_ersten_beruehmten.mp4",
+    "reels/Ohne Lösung/Würfeltürme/9x_KLUG_BildReel_Wuerfeltuerme_B1107-1400_03_leicht_A.mp4"
   ],
   "termine_erledigt": [
     "2026-10-19_08:00_reel",
@@ -201,10 +219,28 @@
     "2026-12-02_16:30_reel",
     "2026-12-02_21:00_raetsel",
     "2026-12-03_16:30_reel_extra_schuettelgeschichte",
-    "2026-12-03_21:00_raetsel"
+    "2026-12-03_21:00_raetsel",
+    "2026-12-04_16:30_reel_extra_logik",
+    "2026-12-04_21:00_raetsel",
+    "2026-12-05_16:30_reel",
+    "2026-12-05_21:00_raetsel",
+    "2026-12-06_16:30_reel_extra_advent",
+    "2026-12-06_21:00_raetsel",
+    "2026-12-07_16:30_reel",
+    "2026-12-07_21:00_raetsel",
+    "2026-12-08_16:30_reel_extra_waage",
+    "2026-12-08_21:00_raetsel",
+    "2026-12-09_16:30_reel",
+    "2026-12-09_21:00_raetsel",
+    "2026-12-10_16:30_reel_extra_schuettelgeschichte",
+    "2026-12-10_21:00_raetsel",
+    "2026-12-11_16:30_reel_extra_logik",
+    "2026-12-11_21:00_raetsel",
+    "2026-12-12_16:30_reel",
+    "2026-12-12_21:00_raetsel"
   ],
-  "letzter_reel_typ": "Entweder oder",
-  "token_erneuert": "2026-11-30",
+  "letzter_reel_typ": "Wissensfragen",
+  "token_erneuert": "2026-12-07",
   "verlauf": [
     {
       "zeit": "2026-10-19T08:19+02:00",
@@ -931,6 +967,141 @@
       "quelle": "reels/Ohne Lösung/Zahnräder/9x_KLUG_BildReel_Zahnraeder_B1107-1404_02_mittel_A.mp4",
       "test": false,
       "raetsel": true
+    },
+    {
+      "zeit": "2026-12-04T16:46+01:00",
+      "typ": "reel",
+      "art": "Logik",
+      "quelle": "reels/Logik/9x_KLUG_Logik_0003_Ueberlagern.mp4",
+      "test": false
+    },
+    {
+      "zeit": "2026-12-04T21:16+01:00",
+      "typ": "reel",
+      "art": "Kippen",
+      "quelle": "reels/Ohne Lösung/Kippen/9x_KLUG_Kippen_0001.mp4",
+      "test": false,
+      "raetsel": true
+    },
+    {
+      "zeit": "2026-12-05T16:45+01:00",
+      "typ": "reel",
+      "art": "Ausreißer",
+      "quelle": "reels/Ausreißer/9x_KLUG_Reel_Ausreisser_GEHIRN_GEHRIN_char.mp4",
+      "test": false
+    },
+    {
+      "zeit": "2026-12-05T21:15+01:00",
+      "typ": "reel",
+      "art": "Buchstabenreihe",
+      "quelle": "reels/Ohne Lösung/Buchstabenreihe/9x_KLUG_BildReel_Buchstabenreihe_B1107-1423_03_sehr-leicht_A.mp4",
+      "test": false,
+      "raetsel": true
+    },
+    {
+      "zeit": "2026-12-06T16:45+01:00",
+      "typ": "reel",
+      "art": "Advent",
+      "quelle": "reels/Advent/Adventsraetsel_2.mp4",
+      "test": false
+    },
+    {
+      "zeit": "2026-12-06T21:16+01:00",
+      "typ": "reel",
+      "art": "Minensuche",
+      "quelle": "reels/Ohne Lösung/Minensuche/9x_KLUG_BildReel_Minensuche_B1107-1427_04_sehr-leicht_A.mp4",
+      "test": false,
+      "raetsel": true
+    },
+    {
+      "zeit": "2026-12-07T16:47+01:00",
+      "typ": "reel",
+      "art": "optische täuschung",
+      "quelle": "reels/optische täuschung/9x_KLUG_Reel_Vergleiche_die_beiden_orangen_Balken.mp4",
+      "test": false
+    },
+    {
+      "zeit": "2026-12-07T21:16+01:00",
+      "typ": "reel",
+      "art": "Gedrehte Figur",
+      "quelle": "reels/Ohne Lösung/Gedrehte Figur/9x_KLUG_BildReel_Gedrehte_Figur_B1107-1425_03_extrem-schwer_A.mp4",
+      "test": false,
+      "raetsel": true
+    },
+    {
+      "zeit": "2026-12-08T16:46+01:00",
+      "typ": "reel",
+      "art": "Waage",
+      "quelle": "reels/Waage/9x_KLUG_Waage_0004.mp4",
+      "test": false
+    },
+    {
+      "zeit": "2026-12-08T21:15+01:00",
+      "typ": "reel",
+      "art": "Quadrate zählen",
+      "quelle": "reels/Ohne Lösung/Quadrate zählen/9x_KLUG_BildReel_Quadrate_zaehlen_B1107-1401_03_leicht_A.mp4",
+      "test": false,
+      "raetsel": true
+    },
+    {
+      "zeit": "2026-12-09T16:46+01:00",
+      "typ": "reel",
+      "art": "wahr oder falsch",
+      "quelle": "reels/wahr oder falsch/9x_KLUG_Reel_WAHR_ODER_FALSCH_wasserfall.mp4",
+      "test": false
+    },
+    {
+      "zeit": "2026-12-09T21:16+01:00",
+      "typ": "reel",
+      "art": "Streichhölzer",
+      "quelle": "reels/Ohne Lösung/Streichhölzer/9x_KLUG_BildReel_Streichhoelzer_B1107-1405_03_leicht_A.mp4",
+      "test": false,
+      "raetsel": true
+    },
+    {
+      "zeit": "2026-12-10T16:46+01:00",
+      "typ": "reel",
+      "art": "Schuettelgeschichte",
+      "quelle": "reels/Schuettelgeschichte/9x_KLUG_Schuettelgeschichte_Hellseher_verpasste_gerechnet.mp4",
+      "test": false
+    },
+    {
+      "zeit": "2026-12-10T21:16+01:00",
+      "typ": "reel",
+      "art": "Symbolrätsel",
+      "quelle": "reels/Ohne Lösung/Symbolrätsel/9x_KLUG_BildReel_Symbolraetsel_B1107-1349_03_leicht_A.mp4",
+      "test": false,
+      "raetsel": true
+    },
+    {
+      "zeit": "2026-12-11T16:46+01:00",
+      "typ": "reel",
+      "art": "Logik",
+      "quelle": "reels/Logik/9x_KLUG_Logik_0004_Gemeinsam.mp4",
+      "test": false
+    },
+    {
+      "zeit": "2026-12-11T21:15+01:00",
+      "typ": "reel",
+      "art": "Würfelnetz",
+      "quelle": "reels/Ohne Lösung/Würfelnetz/9x_KLUG_BildReel_Wuerfelnetz_B1107-1403_03_leicht_A.mp4",
+      "test": false,
+      "raetsel": true
+    },
+    {
+      "zeit": "2026-12-12T16:46+01:00",
+      "typ": "reel",
+      "art": "Wissensfragen",
+      "quelle": "reels/Wissensfragen/9x_KLUG_Wissensfrage_Was_wurde_mit_der_ersten_beruehmten.mp4",
+      "test": false
+    },
+    {
+      "zeit": "2026-12-12T21:16+01:00",
+      "typ": "reel",
+      "art": "Würfeltürme",
+      "quelle": "reels/Ohne Lösung/Würfeltürme/9x_KLUG_BildReel_Wuerfeltuerme_B1107-1400_03_leicht_A.mp4",
+      "test": false,
+      "raetsel": true
     }
   ],
   "fehlversuche": {
@@ -1126,6 +1297,60 @@
       "status": "aus"
     },
     "reels/Ohne Lösung/Zahnräder/9x_KLUG_BildReel_Zahnraeder_B1107-1404_02_mittel_A.mp4": {
+      "status": "aus"
+    },
+    "reels/Logik/9x_KLUG_Logik_0003_Ueberlagern.mp4": {
+      "status": "aus"
+    },
+    "reels/Ohne Lösung/Kippen/9x_KLUG_Kippen_0001.mp4": {
+      "status": "aus"
+    },
+    "reels/Ausreißer/9x_KLUG_Reel_Ausreisser_GEHIRN_GEHRIN_char.mp4": {
+      "status": "aus"
+    },
+    "reels/Ohne Lösung/Buchstabenreihe/9x_KLUG_BildReel_Buchstabenreihe_B1107-1423_03_sehr-leicht_A.mp4": {
+      "status": "aus"
+    },
+    "reels/Advent/Adventsraetsel_2.mp4": {
+      "status": "aus"
+    },
+    "reels/Ohne Lösung/Minensuche/9x_KLUG_BildReel_Minensuche_B1107-1427_04_sehr-leicht_A.mp4": {
+      "status": "aus"
+    },
+    "reels/optische täuschung/9x_KLUG_Reel_Vergleiche_die_beiden_orangen_Balken.mp4": {
+      "status": "aus"
+    },
+    "reels/Ohne Lösung/Gedrehte Figur/9x_KLUG_BildReel_Gedrehte_Figur_B1107-1425_03_extrem-schwer_A.mp4": {
+      "status": "aus"
+    },
+    "reels/Waage/9x_KLUG_Waage_0004.mp4": {
+      "status": "aus"
+    },
+    "reels/Ohne Lösung/Quadrate zählen/9x_KLUG_BildReel_Quadrate_zaehlen_B1107-1401_03_leicht_A.mp4": {
+      "status": "aus"
+    },
+    "reels/wahr oder falsch/9x_KLUG_Reel_WAHR_ODER_FALSCH_wasserfall.mp4": {
+      "status": "aus"
+    },
+    "reels/Ohne Lösung/Streichhölzer/9x_KLUG_BildReel_Streichhoelzer_B1107-1405_03_leicht_A.mp4": {
+      "status": "aus"
+    },
+    "reels/Schuettelgeschichte/9x_KLUG_Schuettelgeschichte_Hellseher_verpasste_gerechnet.mp4": {
+      "status": "aus"
+    },
+    "reels/Ohne Lösung/Symbolrätsel/9x_KLUG_BildReel_Symbolraetsel_B1107-1349_03_leicht_A.mp4": {
+      "status": "aus"
+    },
+    "reels/Logik/9x_KLUG_Logik_0004_Gemeinsam.mp4": {
+      "status": "aus"
+    },
+    "reels/Ohne Lösung/Würfelnetz/9x_KLUG_BildReel_Wuerfelnetz_B1107-1403_03_leicht_A.mp4": {
+      "status": "aus"
+    },
+    "reels/Wissensfragen/9x_KLUG_Wissensfrage_Was_wurde_mit_der_ersten_beruehmten.mp4": {
+      "status": "aus"
+    },
+    "reels/Ohne Lösung/Würfeltürme/9x_KLUG_BildReel_Wuerfeltuerme_B1107-1400_03_leicht_A.mp4": {
       "status": "aus"
     }
   },
@@ -1460,7 +1685,115 @@
       "id": "1181322584404090",
       "link": "https://www.facebook.com/reel/1181322584404090/",
       "zeit": "2026-12-03T21:16+01:00"
+    },
+    "reels/Logik/9x_KLUG_Logik_0003_Ueberlagern.mp4": {
+      "status": "ok",
+      "id": "2119921011989975",
+      "link": "https://www.facebook.com/reel/2119921011989975/",
+      "zeit": "2026-12-04T16:47+01:00"
+    },
+    "reels/Ohne Lösung/Kippen/9x_KLUG_Kippen_0001.mp4": {
+      "status": "ok",
+      "id": "1429429808960547",
+      "link": "https://www.facebook.com/reel/1429429808960547/",
+      "zeit": "2026-12-04T21:16+01:00"
+    },
+    "reels/Ausreißer/9x_KLUG_Reel_Ausreisser_GEHIRN_GEHRIN_char.mp4": {
+      "status": "ok",
+      "id": "1659098482610505",
+      "link": "https://www.facebook.com/reel/1659098482610505/",
+      "zeit": "2026-12-05T16:46+01:00"
+    },
+    "reels/Ohne Lösung/Buchstabenreihe/9x_KLUG_BildReel_Buchstabenreihe_B1107-1423_03_sehr-leicht_A.mp4": {
+      "status": "ok",
+      "id": "1217377744295262",
+      "link": "https://www.facebook.com/reel/1217377744295262/",
+      "zeit": "2026-12-05T21:16+01:00"
+    },
+    "reels/Advent/Adventsraetsel_2.mp4": {
+      "status": "ok",
+      "id": "1688578009307748",
+      "link": "https://www.facebook.com/reel/1688578009307748/",
+      "zeit": "2026-12-06T16:46+01:00"
+    },
+    "reels/Ohne Lösung/Minensuche/9x_KLUG_BildReel_Minensuche_B1107-1427_04_sehr-leicht_A.mp4": {
+      "status": "ok",
+      "id": "1877435786728107",
+      "link": "https://www.facebook.com/reel/1877435786728107/",
+      "zeit": "2026-12-06T21:17+01:00"
+    },
+    "reels/optische täuschung/9x_KLUG_Reel_Vergleiche_die_beiden_orangen_Balken.mp4": {
+      "status": "ok",
+      "id": "1551869650097753",
+      "link": "https://www.facebook.com/reel/1551869650097753/",
+      "zeit": "2026-12-07T16:48+01:00"
+    },
+    "reels/Ohne Lösung/Gedrehte Figur/9x_KLUG_BildReel_Gedrehte_Figur_B1107-1425_03_extrem-schwer_A.mp4": {
+      "status": "ok",
+      "id": "1724912999055739",
+      "link": "https://www.facebook.com/reel/1724912999055739/",
+      "zeit": "2026-12-07T21:16+01:00"
+    },
+    "reels/Waage/9x_KLUG_Waage_0004.mp4": {
+      "status": "ok",
+      "id": "1372303964905564",
+      "link": "https://www.facebook.com/reel/1372303964905564/",
+      "zeit": "2026-12-08T16:46+01:00"
+    },
+    "reels/Ohne Lösung/Quadrate zählen/9x_KLUG_BildReel_Quadrate_zaehlen_B1107-1401_03_leicht_A.mp4": {
+      "status": "ok",
+      "id": "3277165625813290",
+      "link": "https://www.facebook.com/reel/3277165625813290/",
+      "zeit": "2026-12-08T21:16+01:00"
+    },
+    "reels/wahr oder falsch/9x_KLUG_Reel_WAHR_ODER_FALSCH_wasserfall.mp4": {
+      "status": "ok",
+      "id": "1862012604951987",
+      "link": "https://www.facebook.com/reel/1862012604951987/",
+      "zeit": "2026-12-09T16:46+01:00"
+    },
+    "reels/Ohne Lösung/Streichhölzer/9x_KLUG_BildReel_Streichhoelzer_B1107-1405_03_leicht_A.mp4": {
+      "status": "ok",
+      "id": "2445260292671888",
+      "link": "https://www.facebook.com/reel/2445260292671888/",
+      "zeit": "2026-12-09T21:17+01:00"
+    },
+    "reels/Schuettelgeschichte/9x_KLUG_Schuettelgeschichte_Hellseher_verpasste_gerechnet.mp4": {
+      "status": "ok",
+      "id": "1734585524674106",
+      "link": "https://www.facebook.com/reel/1734585524674106/",
+      "zeit": "2026-12-10T16:46+01:00"
+    },
+    "reels/Ohne Lösung/Symbolrätsel/9x_KLUG_BildReel_Symbolraetsel_B1107-1349_03_leicht_A.mp4": {
+      "status": "ok",
+      "id": "2346626479404039",
+      "link": "https://www.facebook.com/reel/2346626479404039/",
+      "zeit": "2026-12-10T21:16+01:00"
+    },
+    "reels/Logik/9x_KLUG_Logik_0004_Gemeinsam.mp4": {
+      "status": "ok",
+      "id": "1495491255881590",
+      "link": "https://www.facebook.com/reel/1495491255881590/",
+      "zeit": "2026-12-11T16:46+01:00"
+    },
+    "reels/Ohne Lösung/Würfelnetz/9x_KLUG_BildReel_Wuerfelnetz_B1107-1403_03_leicht_A.mp4": {
+      "status": "ok",
+      "id": "1726359385498036",
+      "link": "https://www.facebook.com/reel/1726359385498036/",
+      "zeit": "2026-12-11T21:16+01:00"
+    },
+    "reels/Wissensfragen/9x_KLUG_Wissensfrage_Was_wurde_mit_der_ersten_beruehmten.mp4": {
+      "status": "ok",
+      "id": "1816310249484776",
+      "link": "https://www.facebook.com/reel/1816310249484776/",
+      "zeit": "2026-12-12T16:46+01:00"
+    },
+    "reels/Ohne Lösung/Würfeltürme/9x_KLUG_BildReel_Wuerfeltuerme_B1107-1400_03_leicht_A.mp4": {
+      "status": "ok",
+      "id": "1689278565935506",
+      "link": "https://www.facebook.com/reel/1689278565935506/",
+      "zeit": "2026-12-12T21:17+01:00"
     }
   },
-  "letzte_raetsel_art": "Zahnräder"
+  "letzte_raetsel_art": "Würfeltürme"
 }
