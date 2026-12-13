@@ -117,7 +117,8 @@
     "reels/Logik/9x_KLUG_Logik_0004_Gemeinsam.mp4",
     "reels/Ohne Lösung/Würfelnetz/9x_KLUG_BildReel_Wuerfelnetz_B1107-1403_03_leicht_A.mp4",
     "reels/Wissensfragen/9x_KLUG_Wissensfrage_Was_wurde_mit_der_ersten_beruehmten.mp4",
-    "reels/Ohne Lösung/Würfeltürme/9x_KLUG_BildReel_Wuerfeltuerme_B1107-1400_03_leicht_A.mp4"
+    "reels/Ohne Lösung/Würfeltürme/9x_KLUG_BildReel_Wuerfeltuerme_B1107-1400_03_leicht_A.mp4",
+    "reels/Advent/Adventsraetsel_3.mp4"
   ],
   "termine_erledigt": [
     "2026-10-19_08:00_reel",
@@ -237,7 +238,8 @@
     "2026-12-11_16:30_reel_extra_logik",
     "2026-12-11_21:00_raetsel",
     "2026-12-12_16:30_reel",
-    "2026-12-12_21:00_raetsel"
+    "2026-12-12_21:00_raetsel",
+    "2026-12-13_16:30_reel_extra_advent"
   ],
   "letzter_reel_typ": "Wissensfragen",
   "token_erneuert": "2026-12-07",
@@ -1102,6 +1104,13 @@
       "quelle": "reels/Ohne Lösung/Würfeltürme/9x_KLUG_BildReel_Wuerfeltuerme_B1107-1400_03_leicht_A.mp4",
       "test": false,
       "raetsel": true
+    },
+    {
+      "zeit": "2026-12-13T16:46+01:00",
+      "typ": "reel",
+      "art": "Advent",
+      "quelle": "reels/Advent/Adventsraetsel_3.mp4",
+      "test": false
     }
   ],
   "fehlversuche": {
@@ -1351,6 +1360,9 @@
       "status": "aus"
     },
     "reels/Ohne Lösung/Würfeltürme/9x_KLUG_BildReel_Wuerfeltuerme_B1107-1400_03_leicht_A.mp4": {
+      "status": "aus"
+    },
+    "reels/Advent/Adventsraetsel_3.mp4": {
       "status": "aus"
     }
   },
@@ -1793,6 +1805,12 @@
       "id": "1689278565935506",
       "link": "https://www.facebook.com/reel/1689278565935506/",
       "zeit": "2026-12-12T21:17+01:00"
+    },
+    "reels/Advent/Adventsraetsel_3.mp4": {
+      "status": "ok",
+      "id": "1883682146011294",
+      "link": "https://www.facebook.com/reel/1883682146011294/",
+      "zeit": "2026-12-13T16:46+01:00"
     }
   },
   "letzte_raetsel_art": "Würfeltürme"
