@@ -118,7 +118,8 @@
     "reels/Ohne Lösung/Würfelnetz/9x_KLUG_BildReel_Wuerfelnetz_B1107-1403_03_leicht_A.mp4",
     "reels/Wissensfragen/9x_KLUG_Wissensfrage_Was_wurde_mit_der_ersten_beruehmten.mp4",
     "reels/Ohne Lösung/Würfeltürme/9x_KLUG_BildReel_Wuerfeltuerme_B1107-1400_03_leicht_A.mp4",
-    "reels/Advent/Adventsraetsel_3.mp4"
+    "reels/Advent/Adventsraetsel_3.mp4",
+    "reels/Ohne Lösung/Zahlenmauer/9x_KLUG_BildReel_Zahlenmauer_B1107-1359_03_leicht_A.mp4"
   ],
   "termine_erledigt": [
     "2026-10-19_08:00_reel",
@@ -239,7 +240,8 @@
     "2026-12-11_21:00_raetsel",
     "2026-12-12_16:30_reel",
     "2026-12-12_21:00_raetsel",
-    "2026-12-13_16:30_reel_extra_advent"
+    "2026-12-13_16:30_reel_extra_advent",
+    "2026-12-13_21:00_raetsel"
   ],
   "letzter_reel_typ": "Wissensfragen",
   "token_erneuert": "2026-12-07",
@@ -1111,6 +1113,14 @@
       "art": "Advent",
       "quelle": "reels/Advent/Adventsraetsel_3.mp4",
       "test": false
+    },
+    {
+      "zeit": "2026-12-13T21:21+01:00",
+      "typ": "reel",
+      "art": "Zahlenmauer",
+      "quelle": "reels/Ohne Lösung/Zahlenmauer/9x_KLUG_BildReel_Zahlenmauer_B1107-1359_03_leicht_A.mp4",
+      "test": false,
+      "raetsel": true
     }
   ],
   "fehlversuche": {
@@ -1363,6 +1373,9 @@
       "status": "aus"
     },
     "reels/Advent/Adventsraetsel_3.mp4": {
+      "status": "aus"
+    },
+    "reels/Ohne Lösung/Zahlenmauer/9x_KLUG_BildReel_Zahlenmauer_B1107-1359_03_leicht_A.mp4": {
       "status": "aus"
     }
   },
@@ -1811,7 +1824,13 @@
       "id": "1883682146011294",
       "link": "https://www.facebook.com/reel/1883682146011294/",
       "zeit": "2026-12-13T16:46+01:00"
+    },
+    "reels/Ohne Lösung/Zahlenmauer/9x_KLUG_BildReel_Zahlenmauer_B1107-1359_03_leicht_A.mp4": {
+      "status": "ok",
+      "id": "1187132443676768",
+      "link": "https://www.facebook.com/reel/1187132443676768/",
+      "zeit": "2026-12-13T21:21+01:00"
     }
   },
-  "letzte_raetsel_art": "Würfeltürme"
+  "letzte_raetsel_art": "Zahlenmauer"
 }
