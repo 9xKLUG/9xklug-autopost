@@ -119,7 +119,8 @@
     "reels/Wissensfragen/9x_KLUG_Wissensfrage_Was_wurde_mit_der_ersten_beruehmten.mp4",
     "reels/Ohne Lösung/Würfeltürme/9x_KLUG_BildReel_Wuerfeltuerme_B1107-1400_03_leicht_A.mp4",
     "reels/Advent/Adventsraetsel_3.mp4",
-    "reels/Ohne Lösung/Zahlenmauer/9x_KLUG_BildReel_Zahlenmauer_B1107-1359_03_leicht_A.mp4"
+    "reels/Ohne Lösung/Zahlenmauer/9x_KLUG_BildReel_Zahlenmauer_B1107-1359_03_leicht_A.mp4",
+    "reels/Waage/9x_KLUG_Waage_0005.mp4"
   ],
   "termine_erledigt": [
     "2026-10-19_08:00_reel",
@@ -241,10 +242,11 @@
     "2026-12-12_16:30_reel",
     "2026-12-12_21:00_raetsel",
     "2026-12-13_16:30_reel_extra_advent",
-    "2026-12-13_21:00_raetsel"
+    "2026-12-13_21:00_raetsel",
+    "2026-12-14_21:00_raetsel"
   ],
   "letzter_reel_typ": "Wissensfragen",
-  "token_erneuert": "2026-12-07",
+  "token_erneuert": "2026-12-14",
   "verlauf": [
     {
       "zeit": "2026-10-19T08:19+02:00",
@@ -1121,6 +1123,14 @@
       "quelle": "reels/Ohne Lösung/Zahlenmauer/9x_KLUG_BildReel_Zahlenmauer_B1107-1359_03_leicht_A.mp4",
       "test": false,
       "raetsel": true
+    },
+    {
+      "zeit": "2026-12-14T21:16+01:00",
+      "typ": "reel",
+      "art": "Waage",
+      "quelle": "reels/Waage/9x_KLUG_Waage_0005.mp4",
+      "test": false,
+      "raetsel": true
     }
   ],
   "fehlversuche": {
@@ -1376,6 +1386,9 @@
       "status": "aus"
     },
     "reels/Ohne Lösung/Zahlenmauer/9x_KLUG_BildReel_Zahlenmauer_B1107-1359_03_leicht_A.mp4": {
+      "status": "aus"
+    },
+    "reels/Waage/9x_KLUG_Waage_0005.mp4": {
       "status": "aus"
     }
   },
@@ -1830,7 +1843,13 @@
       "id": "1187132443676768",
       "link": "https://www.facebook.com/reel/1187132443676768/",
       "zeit": "2026-12-13T21:21+01:00"
+    },
+    "reels/Waage/9x_KLUG_Waage_0005.mp4": {
+      "status": "ok",
+      "id": "30210076668577670",
+      "link": "https://www.facebook.com/reel/30210076668577670/",
+      "zeit": "2026-12-14T21:16+01:00"
     }
   },
-  "letzte_raetsel_art": "Zahlenmauer"
+  "letzte_raetsel_art": "Waage"
 }
