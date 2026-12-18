@@ -125,7 +125,8 @@
     "reels/Ohne Lösung/Zahlenreihe/9x_KLUG_BildReel_Zahlenreihe_B1107-1347_03_leicht_A.mp4",
     "reels/Ohne Lösung/Zahlenschloss/9x_KLUG_BildReel_Zahlenschloss_B1107-1424_03_sehr-leicht_A.mp4",
     "reels/Ohne Lösung/Papierfalten/9x_KLUG_BildReel_Papier_falten_B1107-1407_03_leicht_A.mp4",
-    "reels/optische täuschung/9x_KLUG_Reel_Vergleiche_die_beiden_orangen_Kreise.mp4"
+    "reels/optische täuschung/9x_KLUG_Reel_Vergleiche_die_beiden_orangen_Kreise.mp4",
+    "reels/Ohne Lösung/Zahnräder/9x_KLUG_BildReel_Zahnraeder_B1107-1404_03_schwer_A.mp4"
   ],
   "termine_erledigt": [
     "2026-10-19_08:00_reel",
@@ -253,7 +254,8 @@
     "2026-12-15_21:00_raetsel",
     "2026-12-16_21:00_raetsel",
     "2026-12-17_21:00_raetsel",
-    "2026-12-18_16:30_reel"
+    "2026-12-18_16:30_reel",
+    "2026-12-18_21:00_raetsel"
   ],
   "letzter_reel_typ": "optische täuschung",
   "token_erneuert": "2026-12-14",
@@ -1179,6 +1181,14 @@
       "art": "optische täuschung",
       "quelle": "reels/optische täuschung/9x_KLUG_Reel_Vergleiche_die_beiden_orangen_Kreise.mp4",
       "test": false
+    },
+    {
+      "zeit": "2026-12-18T21:16+01:00",
+      "typ": "reel",
+      "art": "Zahnräder",
+      "quelle": "reels/Ohne Lösung/Zahnräder/9x_KLUG_BildReel_Zahnraeder_B1107-1404_03_schwer_A.mp4",
+      "test": false,
+      "raetsel": true
     }
   ],
   "fehlversuche": {
@@ -1452,6 +1462,9 @@
       "status": "aus"
     },
     "reels/optische täuschung/9x_KLUG_Reel_Vergleiche_die_beiden_orangen_Kreise.mp4": {
+      "status": "aus"
+    },
+    "reels/Ohne Lösung/Zahnräder/9x_KLUG_BildReel_Zahnraeder_B1107-1404_03_schwer_A.mp4": {
       "status": "aus"
     }
   },
@@ -1942,7 +1955,13 @@
       "id": "1672066391073470",
       "link": "https://www.facebook.com/reel/1672066391073470/",
       "zeit": "2026-12-18T16:47+01:00"
+    },
+    "reels/Ohne Lösung/Zahnräder/9x_KLUG_BildReel_Zahnraeder_B1107-1404_03_schwer_A.mp4": {
+      "status": "ok",
+      "id": "2142097883178339",
+      "link": "https://www.facebook.com/reel/2142097883178339/",
+      "zeit": "2026-12-18T21:16+01:00"
     }
   },
-  "letzte_raetsel_art": "Papierfalten"
+  "letzte_raetsel_art": "Zahnräder"
 }
