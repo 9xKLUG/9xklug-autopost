@@ -131,7 +131,8 @@
     "reels/Advent/Adventsraetsel_4.mp4",
     "reels/Ohne Lösung/Buchstabenreihe/9x_KLUG_BildReel_Buchstabenreihe_B1107-1423_04_sehr-leicht_A.mp4",
     "reels/Ohne Lösung/Minensuche/9x_KLUG_BildReel_Minensuche_B1107-1427_05_sehr-leicht_A.mp4",
-    "reels/Wissensfragen/9x_KLUG_Wissensfrage_Welche_dieser_Persoenlichkeiten_erhielt_einen_Lite.mp4"
+    "reels/Wissensfragen/9x_KLUG_Wissensfrage_Welche_dieser_Persoenlichkeiten_erhielt_einen_Lite.mp4",
+    "reels/Logik/9x_KLUG_Logik_0005_Drehen.mp4"
   ],
   "termine_erledigt": [
     "2026-10-19_08:00_reel",
@@ -265,7 +266,8 @@
     "2026-12-20_16:30_reel_extra_advent",
     "2026-12-20_21:00_raetsel",
     "2026-12-21_21:00_raetsel",
-    "2026-12-22_16:30_reel"
+    "2026-12-22_16:30_reel",
+    "2026-12-22_21:00_raetsel"
   ],
   "letzter_reel_typ": "Wissensfragen",
   "token_erneuert": "2026-12-21",
@@ -1237,6 +1239,14 @@
       "art": "Wissensfragen",
       "quelle": "reels/Wissensfragen/9x_KLUG_Wissensfrage_Welche_dieser_Persoenlichkeiten_erhielt_einen_Lite.mp4",
       "test": false
+    },
+    {
+      "zeit": "2026-12-22T21:16+01:00",
+      "typ": "reel",
+      "art": "Logik",
+      "quelle": "reels/Logik/9x_KLUG_Logik_0005_Drehen.mp4",
+      "test": false,
+      "raetsel": true
     }
   ],
   "fehlversuche": {
@@ -1528,6 +1538,9 @@
       "status": "aus"
     },
     "reels/Wissensfragen/9x_KLUG_Wissensfrage_Welche_dieser_Persoenlichkeiten_erhielt_einen_Lite.mp4": {
+      "status": "aus"
+    },
+    "reels/Logik/9x_KLUG_Logik_0005_Drehen.mp4": {
       "status": "aus"
     }
   },
@@ -2054,7 +2067,13 @@
       "id": "1080562628397776",
       "link": "https://www.facebook.com/reel/1080562628397776/",
       "zeit": "2026-12-22T16:47+01:00"
+    },
+    "reels/Logik/9x_KLUG_Logik_0005_Drehen.mp4": {
+      "status": "ok",
+      "id": "2390363311724449",
+      "link": "https://www.facebook.com/reel/2390363311724449/",
+      "zeit": "2026-12-22T21:17+01:00"
     }
   },
-  "letzte_raetsel_art": "Minensuche"
+  "letzte_raetsel_art": "Logik"
 }
