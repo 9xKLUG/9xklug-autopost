@@ -133,7 +133,8 @@
     "reels/Ohne Lösung/Minensuche/9x_KLUG_BildReel_Minensuche_B1107-1427_05_sehr-leicht_A.mp4",
     "reels/Wissensfragen/9x_KLUG_Wissensfrage_Welche_dieser_Persoenlichkeiten_erhielt_einen_Lite.mp4",
     "reels/Logik/9x_KLUG_Logik_0005_Drehen.mp4",
-    "reels/Ohne Lösung/Gedrehte Figur/9x_KLUG_BildReel_Gedrehte_Figur_B1107-1425_04_extrem-schwer_A.mp4"
+    "reels/Ohne Lösung/Gedrehte Figur/9x_KLUG_BildReel_Gedrehte_Figur_B1107-1425_04_extrem-schwer_A.mp4",
+    "reels/Ohne Lösung/Quadrate zählen/9x_KLUG_BildReel_Quadrate_zaehlen_B1107-1401_04_leicht_A.mp4"
   ],
   "termine_erledigt": [
     "2026-10-19_08:00_reel",
@@ -269,7 +270,8 @@
     "2026-12-21_21:00_raetsel",
     "2026-12-22_16:30_reel",
     "2026-12-22_21:00_raetsel",
-    "2026-12-23_21:00_raetsel"
+    "2026-12-23_21:00_raetsel",
+    "2026-12-24_21:00_raetsel"
   ],
   "letzter_reel_typ": "Wissensfragen",
   "token_erneuert": "2026-12-21",
@@ -1257,6 +1259,14 @@
       "quelle": "reels/Ohne Lösung/Gedrehte Figur/9x_KLUG_BildReel_Gedrehte_Figur_B1107-1425_04_extrem-schwer_A.mp4",
       "test": false,
       "raetsel": true
+    },
+    {
+      "zeit": "2026-12-24T21:16+01:00",
+      "typ": "reel",
+      "art": "Quadrate zählen",
+      "quelle": "reels/Ohne Lösung/Quadrate zählen/9x_KLUG_BildReel_Quadrate_zaehlen_B1107-1401_04_leicht_A.mp4",
+      "test": false,
+      "raetsel": true
     }
   ],
   "fehlversuche": {
@@ -1554,6 +1564,9 @@
       "status": "aus"
     },
     "reels/Ohne Lösung/Gedrehte Figur/9x_KLUG_BildReel_Gedrehte_Figur_B1107-1425_04_extrem-schwer_A.mp4": {
+      "status": "aus"
+    },
+    "reels/Ohne Lösung/Quadrate zählen/9x_KLUG_BildReel_Quadrate_zaehlen_B1107-1401_04_leicht_A.mp4": {
       "status": "aus"
     }
   },
@@ -2092,7 +2105,13 @@
       "id": "1382010313964495",
       "link": "https://www.facebook.com/reel/1382010313964495/",
       "zeit": "2026-12-23T21:16+01:00"
+    },
+    "reels/Ohne Lösung/Quadrate zählen/9x_KLUG_BildReel_Quadrate_zaehlen_B1107-1401_04_leicht_A.mp4": {
+      "status": "ok",
+      "id": "1912098026451279",
+      "link": "https://www.facebook.com/reel/1912098026451279/",
+      "zeit": "2026-12-24T21:16+01:00"
     }
   },
-  "letzte_raetsel_art": "Gedrehte Figur"
+  "letzte_raetsel_art": "Quadrate zählen"
 }
