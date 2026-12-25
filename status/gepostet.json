@@ -135,7 +135,8 @@
     "reels/Logik/9x_KLUG_Logik_0005_Drehen.mp4",
     "reels/Ohne Lösung/Gedrehte Figur/9x_KLUG_BildReel_Gedrehte_Figur_B1107-1425_04_extrem-schwer_A.mp4",
     "reels/Ohne Lösung/Quadrate zählen/9x_KLUG_BildReel_Quadrate_zaehlen_B1107-1401_04_leicht_A.mp4",
-    "reels/Entweder oder/9x_KLUG_EntwederOder_Den_QR-Code_oder_Die_DVD.mp4"
+    "reels/Entweder oder/9x_KLUG_EntwederOder_Den_QR-Code_oder_Die_DVD.mp4",
+    "reels/Ohne Lösung/Streichhölzer/9x_KLUG_BildReel_Streichhoelzer_B1107-1405_04_leicht_A.mp4"
   ],
   "termine_erledigt": [
     "2026-10-19_08:00_reel",
@@ -273,7 +274,8 @@
     "2026-12-22_21:00_raetsel",
     "2026-12-23_21:00_raetsel",
     "2026-12-24_21:00_raetsel",
-    "2026-12-25_16:30_reel"
+    "2026-12-25_16:30_reel",
+    "2026-12-25_21:00_raetsel"
   ],
   "letzter_reel_typ": "Entweder oder",
   "token_erneuert": "2026-12-21",
@@ -1276,6 +1278,14 @@
       "art": "Entweder oder",
       "quelle": "reels/Entweder oder/9x_KLUG_EntwederOder_Den_QR-Code_oder_Die_DVD.mp4",
       "test": false
+    },
+    {
+      "zeit": "2026-12-25T21:16+01:00",
+      "typ": "reel",
+      "art": "Streichhölzer",
+      "quelle": "reels/Ohne Lösung/Streichhölzer/9x_KLUG_BildReel_Streichhoelzer_B1107-1405_04_leicht_A.mp4",
+      "test": false,
+      "raetsel": true
     }
   ],
   "fehlversuche": {
@@ -1579,6 +1589,9 @@
       "status": "aus"
     },
     "reels/Entweder oder/9x_KLUG_EntwederOder_Den_QR-Code_oder_Die_DVD.mp4": {
+      "status": "aus"
+    },
+    "reels/Ohne Lösung/Streichhölzer/9x_KLUG_BildReel_Streichhoelzer_B1107-1405_04_leicht_A.mp4": {
       "status": "aus"
     }
   },
@@ -2129,7 +2142,13 @@
       "id": "1525634506327299",
       "link": "https://www.facebook.com/reel/1525634506327299/",
       "zeit": "2026-12-25T16:46+01:00"
+    },
+    "reels/Ohne Lösung/Streichhölzer/9x_KLUG_BildReel_Streichhoelzer_B1107-1405_04_leicht_A.mp4": {
+      "status": "ok",
+      "id": "2093865711328227",
+      "link": "https://www.facebook.com/reel/2093865711328227/",
+      "zeit": "2026-12-25T21:16+01:00"
     }
   },
-  "letzte_raetsel_art": "Quadrate zählen"
+  "letzte_raetsel_art": "Streichhölzer"
 }
