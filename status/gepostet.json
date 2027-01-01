@@ -143,7 +143,8 @@
     "reels/optische täuschung/9x_KLUG_Reel_Vergleiche_die_beiden_orangen_Linien.mp4",
     "reels/Ohne Lösung/Zahlenmauer/9x_KLUG_BildReel_Zahlenmauer_B1107-1359_04_leicht_A.mp4",
     "reels/Waage/9x_KLUG_Waage_0006.mp4",
-    "reels/Ohne Lösung/Zahlenreihe/9x_KLUG_BildReel_Zahlenreihe_B1107-1347_04_leicht_A.mp4"
+    "reels/Ohne Lösung/Zahlenreihe/9x_KLUG_BildReel_Zahlenreihe_B1107-1347_04_leicht_A.mp4",
+    "reels/Wissensfragen/9x_KLUG_Wissensfrage_Welches_Tier_produziert_wuerfelfoermigen_Kot.mp4"
   ],
   "termine_erledigt": [
     "2026-10-19_08:00_reel",
@@ -289,9 +290,10 @@
     "2026-12-29_16:30_reel",
     "2026-12-29_21:00_raetsel",
     "2026-12-30_21:00_raetsel",
-    "2026-12-31_21:00_raetsel"
+    "2026-12-31_21:00_raetsel",
+    "2027-01-01_16:30_reel"
   ],
-  "letzter_reel_typ": "optische täuschung",
+  "letzter_reel_typ": "Wissensfragen",
   "token_erneuert": "2026-12-28",
   "verlauf": [
     {
@@ -1355,6 +1357,13 @@
       "quelle": "reels/Ohne Lösung/Zahlenreihe/9x_KLUG_BildReel_Zahlenreihe_B1107-1347_04_leicht_A.mp4",
       "test": false,
       "raetsel": true
+    },
+    {
+      "zeit": "2027-01-01T16:46+01:00",
+      "typ": "reel",
+      "art": "Wissensfragen",
+      "quelle": "reels/Wissensfragen/9x_KLUG_Wissensfrage_Welches_Tier_produziert_wuerfelfoermigen_Kot.mp4",
+      "test": false
     }
   ],
   "fehlversuche": {
@@ -1682,6 +1691,9 @@
       "status": "aus"
     },
     "reels/Ohne Lösung/Zahlenreihe/9x_KLUG_BildReel_Zahlenreihe_B1107-1347_04_leicht_A.mp4": {
+      "status": "aus"
+    },
+    "reels/Wissensfragen/9x_KLUG_Wissensfrage_Welches_Tier_produziert_wuerfelfoermigen_Kot.mp4": {
       "status": "aus"
     }
   },
@@ -2280,6 +2292,12 @@
       "id": "1172841702239001",
       "link": "https://www.facebook.com/reel/1172841702239001/",
       "zeit": "2026-12-31T21:16+01:00"
+    },
+    "reels/Wissensfragen/9x_KLUG_Wissensfrage_Welches_Tier_produziert_wuerfelfoermigen_Kot.mp4": {
+      "status": "ok",
+      "id": "2085294448852009",
+      "link": "https://www.facebook.com/reel/2085294448852009/",
+      "zeit": "2027-01-01T16:47+01:00"
     }
   },
   "letzte_raetsel_art": "Zahlenreihe"
