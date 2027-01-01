@@ -144,7 +144,8 @@
     "reels/Ohne Lösung/Zahlenmauer/9x_KLUG_BildReel_Zahlenmauer_B1107-1359_04_leicht_A.mp4",
     "reels/Waage/9x_KLUG_Waage_0006.mp4",
     "reels/Ohne Lösung/Zahlenreihe/9x_KLUG_BildReel_Zahlenreihe_B1107-1347_04_leicht_A.mp4",
-    "reels/Wissensfragen/9x_KLUG_Wissensfrage_Welches_Tier_produziert_wuerfelfoermigen_Kot.mp4"
+    "reels/Wissensfragen/9x_KLUG_Wissensfrage_Welches_Tier_produziert_wuerfelfoermigen_Kot.mp4",
+    "reels/Ohne Lösung/Zahlenschloss/9x_KLUG_BildReel_Zahlenschloss_B1107-1424_04_sehr-leicht_A.mp4"
   ],
   "termine_erledigt": [
     "2026-10-19_08:00_reel",
@@ -291,7 +292,8 @@
     "2026-12-29_21:00_raetsel",
     "2026-12-30_21:00_raetsel",
     "2026-12-31_21:00_raetsel",
-    "2027-01-01_16:30_reel"
+    "2027-01-01_16:30_reel",
+    "2027-01-01_21:00_raetsel"
   ],
   "letzter_reel_typ": "Wissensfragen",
   "token_erneuert": "2026-12-28",
@@ -1364,6 +1366,14 @@
       "art": "Wissensfragen",
       "quelle": "reels/Wissensfragen/9x_KLUG_Wissensfrage_Welches_Tier_produziert_wuerfelfoermigen_Kot.mp4",
       "test": false
+    },
+    {
+      "zeit": "2027-01-01T21:15+01:00",
+      "typ": "reel",
+      "art": "Zahlenschloss",
+      "quelle": "reels/Ohne Lösung/Zahlenschloss/9x_KLUG_BildReel_Zahlenschloss_B1107-1424_04_sehr-leicht_A.mp4",
+      "test": false,
+      "raetsel": true
     }
   ],
   "fehlversuche": {
@@ -1694,6 +1704,9 @@
       "status": "aus"
     },
     "reels/Wissensfragen/9x_KLUG_Wissensfrage_Welches_Tier_produziert_wuerfelfoermigen_Kot.mp4": {
+      "status": "aus"
+    },
+    "reels/Ohne Lösung/Zahlenschloss/9x_KLUG_BildReel_Zahlenschloss_B1107-1424_04_sehr-leicht_A.mp4": {
       "status": "aus"
     }
   },
@@ -2298,7 +2311,13 @@
       "id": "2085294448852009",
       "link": "https://www.facebook.com/reel/2085294448852009/",
       "zeit": "2027-01-01T16:47+01:00"
+    },
+    "reels/Ohne Lösung/Zahlenschloss/9x_KLUG_BildReel_Zahlenschloss_B1107-1424_04_sehr-leicht_A.mp4": {
+      "status": "ok",
+      "id": "1839300684030121",
+      "link": "https://www.facebook.com/reel/1839300684030121/",
+      "zeit": "2027-01-01T21:16+01:00"
     }
   },
-  "letzte_raetsel_art": "Zahlenreihe"
+  "letzte_raetsel_art": "Zahlenschloss"
 }
